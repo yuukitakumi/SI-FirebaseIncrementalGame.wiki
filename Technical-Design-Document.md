@@ -1,5 +1,5 @@
 Firebase IncrementalGame
-# <a name="content"/>Content Version History
+# <a name="#content-version-history"/>Content Version History
 | Time  | Ver | Author | Change |
 | ------------- | ------------- | ------------- | ------------- |
 | 06/10/2021    | 0.0  |  yuukitakumi  | Initial Document |
