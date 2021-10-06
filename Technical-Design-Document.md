@@ -1,7 +1,7 @@
 Firebase IncrementalGame
 
 <a name="contentver"/>
-# Content Version History
+<h1>Content Version History </h1>
 
 
 
@@ -21,6 +21,6 @@ Firebase IncrementalGame
 * [Other Notes](#on)
        
 <a name="#intro"/>
-##  1. Introduction
+<h1>1. Introduction </h1>
 
 Firebase IncrementalGame adalah idle-clicker game dimana pemain mengumpulkan koin dengan cara meng-klik/tap ataupun dengan meninggalkannya. Player juga dapat menambah koin yang didapat setiap klik/tap dan per detik dengan meng-upgrade resource yang ada. Game ini mengimplementasikan firebase jadi pemain dapat menyimpan progress permainan secara cloud/online
