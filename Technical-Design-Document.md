@@ -124,4 +124,6 @@ Game object image digunakan untuk memunculkan gambar unlock resource yang dimunc
 <h1> 4. Technical Design  </h1>
 
 <h2> 4.1. Class Diagram </h2>
-![](https://github.com/yuukitakumi/SI-FirebaseIncrementalGame/blob/main/class.png)
+
+![Class Diagram Image](https://github.com/yuukitakumi/SI-FirebaseIncrementalGame/blob/main/class.png)
+
