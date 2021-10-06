@@ -1,6 +1,7 @@
 Firebase IncrementalGame
+
+<a name="contentver"/>
 # Content Version History
-<a name="#contentver"/>
 
 | Time  | Ver | Author | Change |
 | ------------- | ------------- | ------------- | ------------- |
