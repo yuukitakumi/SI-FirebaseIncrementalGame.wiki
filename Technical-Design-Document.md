@@ -127,3 +127,21 @@ Game object image digunakan untuk memunculkan gambar unlock resource yang dimunc
 
 ![Class Diagram Image](https://github.com/yuukitakumi/SI-FirebaseIncrementalGame/blob/main/class.png)
 
+<h2> 4.2. Activity Diagram </h2>
+
+![Activity Diagram Image](https://github.com/yuukitakumi/SI-FirebaseIncrementalGame/blob/main/active.png)
+
+<a name="ad"/>
+<h1> 5. Administrative Data  </h1>
+
+Menggunakan firebase service
+
+<a name="rc"/>
+<h1> 6. Reusable Codes  </h1>
+
+Reusable Codes bila ada
+
+<a name="on"/>
+<h1> 7. Other Notes  </h1>
+
+Other Notes Bila ada
